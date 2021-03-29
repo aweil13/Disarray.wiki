@@ -1,6 +1,6 @@
 ### MVP 1 User Auth
-* User authentication, users can sign up and login to Boogle. 
-* Users can generate a random user account to play a session, but account info will not be saved and will be lost after session ends.
+* User authentication, users can sign up and login to Disarray. 
+* Users Schema: username, password, games played, wins, losses, draws.
 
 ### MVP 2 Game Logic
 * Two players, each given a randomly generated set of letters displayed on page.
