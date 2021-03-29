@@ -4,5 +4,7 @@
 * Alejandro Weil: Backend 
 
 ## Day 1:
-* Brad and Brekke working on game logic.
-* Alejandro and Marco working on Backend and Frontend.
+* User authentication, create an account and sign up. - Alejandro, Marco
+* Users schema: username, password, games played, wins, losses, draws. - Alejandro, Marco
+* Game logic - Finding file or API to check validity of words created by player. - Brekke, Brad
+* Designing login/signup page - Marco, Alejandro 
