@@ -4,8 +4,9 @@
 
 ### MVP 2 Game Logic
 * Two players, each given a randomly generated set of letters displayed on page.
-* Players have three minutes to click the letters and create the longest valid word they can.
-* Whatever player makes the longest word wins.
+* Players have 3 minutes to create as many words as possible using the set of letters given.
+* Points are recorded based on the length of the word created. 
+* Total points are added up from these individual word point scores and then compared at the end of the round.
 * Validity of words will be checked in either an API or a dictionary file.
 
 ### MVP 3 Individual Leader Board
