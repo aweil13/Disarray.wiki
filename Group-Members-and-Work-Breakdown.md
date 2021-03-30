@@ -8,3 +8,9 @@
 * Users schema: username, password, games played, wins, losses, draws. - Alejandro, Marco
 * Game logic - Finding file or API to check validity of words created by player. - Brekke, Brad
 * Designing login/signup page - Marco, Alejandro 
+
+## Day 2:
+* Working on Frontend containers, board container, login/signup containers and pres components. - Marco 
+* Backend, saving high score for a particular board configuration(board state, score, username). - Alejandro
+* Sockets, announcing to other players that someone has signed in, etc. - Brad 
+* Game logic, timer, winner, game over, etc. - Brekke   
