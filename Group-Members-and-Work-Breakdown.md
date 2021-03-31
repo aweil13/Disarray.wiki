@@ -14,3 +14,8 @@
 * Backend, saving high score for a particular board configuration(board state, score, username). - Alejandro
 * Sockets, announcing to other players that someone has signed in, etc. - Brad 
 * Game logic, timer, winner, game over, etc. - Brekke   
+
+## Day 3:
+* Backend leaderboard, frontend timer for game. - Alejandro
+* Game logic and functions. - Brekke
+* Frontend components, functions, styling. - Brad, Marco.
