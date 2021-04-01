@@ -14,7 +14,7 @@
 * Real time updates.
 
 ### MVP 4 Timer
-* 3 minute timer displaying on game page that starts when both players click a ready button.
+* 2 minute timer displaying on game page that starts when both players click a ready button.
 
 ### MVP 5 Multiplayer functionality (Bonus)
 * Teams of two or more can be formed to compete against each other.
